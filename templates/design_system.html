@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Órbita — Design System: Tipografia, Cores, Animações e Elementos de Interface." />
+  <title>Design System — Órbita®</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body class="ds-body">
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Toast Notification -->
+  <div id="ds-toast" class="ds-toast" aria-live="polite">Token copiado para a área de transferência!</div>
+
+  <!-- Header -->
+  <header class="site-header ds-header">
+    <div class="ds-header-left">
+      <a class="brand" href="/" aria-label="Órbita, início">
+        <span class="brand-mark"><i></i></span>
+        órbita<span>®</span>
+      </a>
+      <span class="ds-version-badge">Design System v1.0</span>
+    </div>
+
+    <nav class="nav ds-nav" aria-label="Navegação do Design System">
+      <a href="#cores">Cores</a>
+      <a href="#tipografia">Tipografia</a>
+      <a href="#animacoes">Animações</a>
+      <a href="#componentes">Componentes</a>
+      <a href="#layout">Grid & Layout</a>
+    </nav>
+
+    <div class="ds-header-actions">
+      <a class="button button--small button--outline" href="/">← Voltar ao site <span>↖</span></a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Visão Geral -->
+    <section class="ds-hero section-wrap" id="visao-geral">
+      <div class="reveal">
+        <div class="eyebrow"><span></span> Documentação & Identidade Visual</div>
+        <h1 class="ds-hero-title">Sistema de Design <em>Órbita</em>.</h1>
+        <p class="ds-hero-text">
+          Guia completo de fundamentos visuais, tokens cromáticos, tipografia editorial, física de animações e biblioteca de componentes desenvolvidos para a presença digital do estúdio.
+        </p>
+      </div>
+
+      <div class="ds-stats-grid reveal">
+        <div class="ds-stat-card">
+          <span class="ds-stat-num">06</span>
+          <span class="ds-stat-label">Tokens de Cores Primárias</span>
+        </div>
+        <div class="ds-stat-card">
+          <span class="ds-stat-num">03</span>
+          <span class="ds-stat-label">Famílias Tipográficas</span>
+        </div>
+        <div class="ds-stat-card">
+          <span class="ds-stat-num">08</span>
+          <span class="ds-stat-label">Físicas de Motion & Animação</span>
+        </div>
+        <div class="ds-stat-card">
+          <span class="ds-stat-num">100%</span>
+          <span class="ds-stat-label">Responsivo & Fluido</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 1: CORES -->
+    <section class="ds-section section-wrap" id="cores">
+      <div class="section-heading reveal">
+        <div>
+          <p class="section-index">( 01 — PALETA CROMÁTICA & TOKENS )</p>
+          <h2>Cores com<br /><em>campo gravitacional.</em></h2>
+        </div>
+        <p>A paleta equilibra superfícies táteis orgânicas com preto denso e acentos de alta voltagem luminescente.</p>
+      </div>
+
+      <h3 class="ds-subheading reveal">Tokens Principais do Estúdio</h3>
+      <div class="ds-colors-grid">
+        <!-- Cor: Paper -->
+        <div class="ds-color-card reveal" data-copy="#f1f0eb">
+          <div class="ds-color-swatch" style="background-color: #f1f0eb; border: 1px solid rgba(16,17,27,0.12);">
+            <span class="ds-contrast-badge ds-contrast--dark">Contraste AAA</span>
+          </div>
+          <div class="ds-color-info">
+            <div class="ds-color-header">
+              <h4>Paper</h4>
+              <span class="ds-token-name">--paper</span>
+            </div>
+            <p class="ds-color-desc">Superfície principal off-white com textura tátil e baixa fadiga visual.</p>
+            <div class="ds-color-values">
+              <code>HEX: #f1f0eb</code>
+              <code>RGB: 241, 240, 235</code>
+            </div>
+            <button class="ds-copy-btn" type="button">Copiar HEX <span>⧉</span></button>
+          </div>
+        </div>
+
+        <!-- Cor: Ink -->
+        <div class="ds-color-card reveal" data-copy="#10111b">
+          <div class="ds-color-swatch" style="background-color: #10111b;">
+            <span class="ds-contrast-badge ds-contrast--light">Contraste AAA</span>
+          </div>
+          <div class="ds-color-info">
+            <div class="ds-color-header">
+              <h4>Ink</h4>
+              <span class="ds-token-name">--ink</span>
+            </div>
+            <p class="ds-color-desc">Preto profundo de alta densidade tipográfica e fundos de imersão.</p>
+            <div class="ds-color-values">
+              <code>HEX: #10111b</code>
+              <code>RGB: 16, 17, 27</code>
+            </div>
+            <button class="ds-copy-btn" type="button">Copiar HEX <span>⧉</span></button>
+          </div>
+        </div>
+
+        <!-- Cor: Acid -->
+        <div class="ds-color-card reveal" data-copy="#c7ff35">
+          <div class="ds-color-swatch" style="background-color: #c7ff35;">
+            <span class="ds-contrast-badge ds-contrast--dark">Acento Neon</span>
+          </div>
+          <div class="ds-color-info">
+            <div class="ds-color-header">
+              <h4>Acid Lime</h4>
+              <span class="ds-token-name">--acid</span>
+            </div>
+            <p class="ds-color-desc">Verde-limão ácido de alto impacto para botões, satélites e pontos focais.</p>
+            <div class="ds-color-values">
+              <code>HEX: #c7ff35</code>
+              <code>RGB: 199, 255, 53</code>
+            </div>
+            <button class="ds-copy-btn" type="button">Copiar HEX <span>⧉</span></button>
+          </div>
+        </div>
+
+        <!-- Cor: Violet -->
+        <div class="ds-color-card reveal" data-copy="#8f73ff">
+          <div class="ds-color-swatch" style="background-color: #8f73ff;">
+            <span class="ds-contrast-badge ds-contrast--light">Cósmico</span>
+          </div>
+          <div class="ds-color-info">
+            <div class="ds-color-header">
+              <h4>Cosmic Violet</h4>
+              <span class="ds-token-name">--violet</span>
+            </div>
+            <p class="ds-color-desc">Violeta elétrico para elementos de manifesto, anéis orbitais e gradientes.</p>
+            <div class="ds-color-values">
+              <code>HEX: #8f73ff</code>
+              <code>RGB: 143, 115, 255</code>
+            </div>
+            <button class="ds-copy-btn" type="button">Copiar HEX <span>⧉</span></button>
+          </div>
+        </div>
+
+        <!-- Cor: Muted -->
+        <div class="ds-color-card reveal" data-copy="#74757e">
+          <div class="ds-color-swatch" style="background-color: #74757e;">
+            <span class="ds-contrast-badge ds-contrast--light">Suporte</span>
+          </div>
+          <div class="ds-color-info">
+            <div class="ds-color-header">
+              <h4>Muted Slate</h4>
+              <span class="ds-token-name">--muted</span>
+            </div>
+            <p class="ds-color-desc">Cinza equilibrado para subtítulos, metadados técnicos e legendas.</p>
+            <div class="ds-color-values">
+              <code>HEX: #74757e</code>
+              <code>RGB: 116, 117, 126</code>
+            </div>
+            <button class="ds-copy-btn" type="button">Copiar HEX <span>⧉</span></button>
+          </div>
+        </div>
+
+        <!-- Cor: Line -->
+        <div class="ds-color-card reveal" data-copy="rgba(16, 17, 27, 0.16)">
+          <div class="ds-color-swatch" style="background-color: rgba(16, 17, 27, 0.16);">
+            <span class="ds-contrast-badge ds-contrast--dark">Estrutural</span>
+          </div>
+          <div class="ds-color-info">
+            <div class="ds-color-header">
+              <h4>Structural Line</h4>
+              <span class="ds-token-name">--line</span>
+            </div>
+            <p class="ds-color-desc">Bordas e divisores sutis que preservam o respiro e a grelha modular.</p>
+            <div class="ds-color-values">
+              <code>RGBA: (16, 17, 27, 0.16)</code>
+              <code>Opacidade: 16%</code>
+            </div>
+            <button class="ds-copy-btn" type="button">Copiar CSS <span>⧉</span></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paletas de Projetos / Cases -->
+      <h3 class="ds-subheading reveal" style="margin-top: 50px;">Paletas Temáticas de Cases</h3>
+      <div class="ds-subcolors-grid">
+        <div class="ds-case-palette reveal">
+          <h4>Aurora House (Warm Solar)</h4>
+          <div class="ds-palette-strip">
+            <div style="background:#b68f67;" title="#b68f67 - Warm Ochre"><span>#b68f67</span></div>
+            <div style="background:#ffe5ae; color:#10111b;" title="#ffe5ae - Solar Cream"><span>#ffe5ae</span></div>
+            <div style="background:#da7d5a;" title="#da7d5a - Terracotta"><span>#da7d5a</span></div>
+            <div style="background:#7b3757;" title="#7b3757 - Deep Nebula"><span>#7b3757</span></div>
+          </div>
+        </div>
+
+        <div class="ds-case-palette reveal">
+          <h4>Nexo Energia (Future Grid)</h4>
+          <div class="ds-palette-strip">
+            <div style="background:#262a37;" title="#262a37 - Dark Obsidian"><span>#262a37</span></div>
+            <div style="background:#81e5ca; color:#10111b;" title="#81e5ca - Cyan Mint"><span>#81e5ca</span></div>
+            <div style="background:#a27cff;" title="#a27cff - Electro Purple"><span>#a27cff</span></div>
+            <div style="background:#f7d75e; color:#10111b;" title="#f7d75e - Solar Amber"><span>#f7d75e</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 2: TIPOGRAFIA -->
+    <section class="ds-section section-wrap" id="tipografia">
+      <div class="section-heading reveal">
+        <div>
+          <p class="section-index">( 02 — TIPOGRAFIA & HIERARQUIA )</p>
+          <h2>Voz editorial e<br /><em>precisão técnica.</em></h2>
+        </div>
+        <p>A combinação de Manrope com DM Mono e toques serifados expressivos cria identidade única entre tecnologia e design editorial.</p>
+      </div>
+
+      <!-- Famílias Tipográficas -->
+      <div class="ds-type-families">
+        <div class="ds-family-card reveal">
+          <div class="ds-family-header">
+            <div>
+              <span class="ds-token-name">Fonte Primária (Display & Body)</span>
+              <h3>Manrope</h3>
+            </div>
+            <span class="ds-badge">Google Fonts</span>
+          </div>
+          <p class="ds-family-spec">Sans-serif geométrica moderna com proporções refinadas e excelente legibilidade em grandes títulos e pequenos textos.</p>
+          <div class="ds-weights-row">
+            <div class="ds-weight-item"><span style="font-weight: 400;">Aa</span><p>Regular 400</p></div>
+            <div class="ds-weight-item"><span style="font-weight: 500;">Aa</span><p>Medium 500</p></div>
+            <div class="ds-weight-item"><span style="font-weight: 600;">Aa</span><p>SemiBold 600</p></div>
+            <div class="ds-weight-item"><span style="font-weight: 700;">Aa</span><p>Bold 700</p></div>
+            <div class="ds-weight-item"><span style="font-weight: 800;">Aa</span><p>ExtraBold 800</p></div>
+          </div>
+        </div>
+
+        <div class="ds-family-card reveal">
+          <div class="ds-family-header">
+            <div>
+              <span class="ds-token-name">Fonte Técnica (Labels, Código & Coordenadas)</span>
+              <h3 style="font-family: var(--mono);">DM Mono</h3>
+            </div>
+            <span class="ds-badge">Monospaced</span>
+          </div>
+          <p class="ds-family-spec">Monospace precisa para marcações técnicas, índices numéricos de seções, metadados e coordenadas celestiais.</p>
+          <div class="ds-weights-row">
+            <div class="ds-weight-item"><span style="font-family: var(--mono); font-weight: 400;">01</span><p>Regular 400</p></div>
+            <div class="ds-weight-item"><span style="font-family: var(--mono); font-weight: 500;">02</span><p>Medium 500</p></div>
+            <div class="ds-weight-item"><span style="font-family: var(--mono); font-style: italic;">03</span><p>Italic 400</p></div>
+          </div>
+        </div>
+
+        <div class="ds-family-card reveal">
+          <div class="ds-family-header">
+            <div>
+              <span class="ds-token-name">Acento Editorial (Ênfase & Poesia)</span>
+              <h3 style="font-family: Georgia, serif; font-style: italic;">Georgia Italic</h3>
+            </div>
+            <span class="ds-badge">Serif Accent</span>
+          </div>
+          <p class="ds-family-spec">Aplicada em tags <code>&lt;em&gt;</code> dentro de títulos e manifestos para quebrar a geometria e conferir cadência e humanidade.</p>
+          <div class="ds-weights-row">
+            <div class="ds-weight-item"><span style="font-family: Georgia, serif; font-style: italic;">ganham</span><p>Ênfase Hero</p></div>
+            <div class="ds-weight-item"><span style="font-family: Georgia, serif; font-style: italic;">ressonância</span><p>Manifesto</p></div>
+            <div class="ds-weight-item"><span style="font-family: Georgia, serif; font-style: italic;">decolar?</span><p>Call to Action</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Escala Tipográfica Specimen -->
+      <h3 class="ds-subheading reveal" style="margin-top: 50px;">Escala Tipográfica & Hierarquia Modular</h3>
+      <div class="ds-specimen-table reveal">
+        <div class="ds-specimen-row">
+          <div class="ds-specimen-meta">
+            <strong>Display Hero</strong>
+            <span>clamp(54px, 6.15vw, 95px)</span>
+            <span>Weight: 800 · Letter-spacing: -0.075em</span>
+          </div>
+          <div class="ds-specimen-render">
+            <div style="font-size: clamp(38px, 5vw, 75px); font-weight: 800; line-height: 0.99; letter-spacing: -0.075em;">
+              Ideias que <em>ganham</em> gravidade.
+            </div>
+          </div>
+        </div>
+
+        <div class="ds-specimen-row">
+          <div class="ds-specimen-meta">
+            <strong>Heading 1</strong>
+            <span>clamp(41px, 4.2vw, 62px)</span>
+            <span>Weight: 800 · Line-height: 0.99</span>
+          </div>
+          <div class="ds-specimen-render">
+            <h1 style="font-size: clamp(32px, 3.8vw, 54px); margin: 0;">Da centelha ao impacto.</h1>
+          </div>
+        </div>
+
+        <div class="ds-specimen-row">
+          <div class="ds-specimen-meta">
+            <strong>Heading 2</strong>
+            <span>clamp(35px, 4.1vw, 50px)</span>
+            <span>Weight: 800 · Line-height: 1.12</span>
+          </div>
+          <div class="ds-specimen-render">
+            <h2 style="font-size: clamp(28px, 3vw, 42px); margin: 0;">Design é o campo de força entre uma boa ideia e o mundo.</h2>
+          </div>
+        </div>
+
+        <div class="ds-specimen-row">
+          <div class="ds-specimen-meta">
+            <strong>Heading 3</strong>
+            <span>25px / 21px</span>
+            <span>Weight: 700 · Line-height: 1.25</span>
+          </div>
+          <div class="ds-specimen-render">
+            <h3 style="font-size: 25px; margin: 0;">Imersão, Direção & Expansão</h3>
+          </div>
+        </div>
+
+        <div class="ds-specimen-row">
+          <div class="ds-specimen-meta">
+            <strong>Body Text</strong>
+            <span>15px / 1.65</span>
+            <span>Weight: 400 · Color: #51525a</span>
+          </div>
+          <div class="ds-specimen-render">
+            <p style="font-size: 15px; line-height: 1.65; color: #51525a; margin: 0; max-width: 620px;">
+              Construímos identidades e produtos digitais para marcas que preferem deixar uma marca no universo. Transformamos descobertas em um território que só poderia ser seu.
+            </p>
+          </div>
+        </div>
+
+        <div class="ds-specimen-row">
+          <div class="ds-specimen-meta">
+            <strong>Mono Index & Overline</strong>
+            <span>11px DM Mono</span>
+            <span>Letter-spacing: 0.02em · Uppercase</span>
+          </div>
+          <div class="ds-specimen-render">
+            <div style="font-family: var(--mono); font-size: 11px; letter-spacing: 0.02em;">( 01 — MANIFESTO ESTRATÉGICO )</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Playground Interativo de Tipografia -->
+      <div class="ds-playground reveal">
+        <div class="ds-playground-header">
+          <h4>🧪 Testador Tipográfico Interativo</h4>
+          <span class="ds-badge">Live Preview</span>
+        </div>
+        <div class="ds-playground-controls">
+          <label>
+            <span>Tamanho da Fonte (<span id="ds-font-size-val">42px</span>):</span>
+            <input type="range" id="ds-font-size" min="14" max="84" value="42" />
+          </label>
+          <label>
+            <span>Peso da Fonte:</span>
+            <select id="ds-font-weight">
+              <option value="400">400 (Regular)</option>
+              <option value="500">500 (Medium)</option>
+              <option value="600">600 (SemiBold)</option>
+              <option value="700">700 (Bold)</option>
+              <option value="800" selected>800 (ExtraBold)</option>
+            </select>
+          </label>
+          <label>
+            <span>Família:</span>
+            <select id="ds-font-family">
+              <option value="var(--display)" selected>Manrope (Display)</option>
+              <option value="var(--mono)">DM Mono (Technical)</option>
+              <option value="Georgia, serif">Georgia (Editorial Serif)</option>
+            </select>
+          </label>
+        </div>
+        <div class="ds-playground-output" id="ds-playground-text" contenteditable="true" spellcheck="false">
+          Órbita cria experiências digitais que conectam marcas ao futuro.
+        </div>
+        <p class="ds-playground-hint">💡 Dica: Você pode clicar diretamente no texto acima e digitar o que quiser para testar!</p>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3: ANIMAÇÕES & MOTION -->
+    <section class="ds-section section-wrap" id="animacoes">
+      <div class="section-heading reveal">
+        <div>
+          <p class="section-index">( 03 — MOTION SYSTEM & FÍSICA )</p>
+          <h2>Movimento contínuo e<br /><em>gravidade fluida.</em></h2>
+        </div>
+        <p>A física de animações do estúdio combina loops cósmicos contínuos com transições reativas que respondem ao usuário.</p>
+      </div>
+
+      <!-- Showcase 1: Carrossel / Marquee Infinito -->
+      <div class="ds-motion-card reveal">
+        <div class="ds-motion-info">
+          <span class="ds-token-name">Loop Contínuo 100% Infinito</span>
+          <h3>Carrossel Marquee Infinito (Seamless Ticker)</h3>
+          <p>
+            Construído com faixas duplas idênticas (<code>marquee-group</code>) sincronizadas via <code>translateX(-50%)</code>. Não possui cortes visuais, não começa no meio e roda ininterruptamente em qualquer resolução de tela.
+          </p>
+          <div class="ds-code-pill">
+            <code>animation: marquee-scroll 25s linear infinite;</code>
+          </div>
+        </div>
+
+        <!-- Demonstração ao vivo do Marquee Infinito -->
+        <div class="ds-marquee-demo">
+          <div class="marquee" style="border-radius: 8px;">
+            <div class="marquee-track" id="ds-demo-marquee">
+              <div class="marquee-group">
+                <span>Estratégia</span><i>✦</i>
+                <span>Marca</span><i>✦</i>
+                <span>Produto digital</span><i>✦</i>
+                <span>Experiências</span><i>✦</i>
+                <span>Identidade</span><i>✦</i>
+                <span>Tecnologia</span><i>✦</i>
+              </div>
+              <div class="marquee-group" aria-hidden="true">
+                <span>Estratégia</span><i>✦</i>
+                <span>Marca</span><i>✦</i>
+                <span>Produto digital</span><i>✦</i>
+                <span>Experiências</span><i>✦</i>
+                <span>Identidade</span><i>✦</i>
+                <span>Tecnologia</span><i>✦</i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="ds-motion-controls">
+          <button class="button button--small" id="ds-marquee-toggle">Pausar / Retomar Marquee</button>
+          <button class="button button--small button--outline" id="ds-marquee-speed">Acelerar (2x)</button>
+        </div>
+      </div>
+
+      <!-- Grid com outras Físicas de Animação -->
+      <div class="ds-motion-grid">
+        <!-- Float -->
+        <div class="ds-motion-box reveal">
+          <div class="ds-motion-stage">
+            <div class="ds-preview-planet"></div>
+          </div>
+          <div class="ds-motion-meta">
+            <h4>Flutuação Gravitacional (Float)</h4>
+            <code>@keyframes float { 50% { transform: translateY(-14px) rotate(5deg); } }</code>
+            <p>Usada no planeta cósmico e nos sois dos projetos para simular leveza gravitacional.</p>
+          </div>
+        </div>
+
+        <!-- Drift -->
+        <div class="ds-motion-box reveal">
+          <div class="ds-motion-stage">
+            <div class="ds-preview-satellite"></div>
+          </div>
+          <div class="ds-motion-meta">
+            <h4>Deriva de Satélite (Drift)</h4>
+            <code>@keyframes drift { 50% { transform: translate(18px, 10px); } }</code>
+            <p>Movimento biaxial assimétrico para partículas e pontos luminescentes da interface.</p>
+          </div>
+        </div>
+
+        <!-- Scroll Reveal -->
+        <div class="ds-motion-box reveal">
+          <div class="ds-motion-stage ds-reveal-stage" id="ds-reveal-test-box">
+            <div class="ds-preview-reveal-card">
+              <span>01</span>
+              <h5>Entrada Fluida</h5>
+              <p>cubic-bezier(0.22, 1, 0.36, 1)</p>
+            </div>
+          </div>
+          <div class="ds-motion-meta">
+            <h4>Scroll Reveal (IntersectionObserver)</h4>
+            <code>opacity 0.65s ease, transform 0.65s cubic-bezier(...)</code>
+            <button class="button button--small button--outline" id="ds-replay-reveal" style="margin-top: 8px;">Re-disparar Animação</button>
+          </div>
+        </div>
+
+        <!-- Brutalist Hover Physics -->
+        <div class="ds-motion-box reveal">
+          <div class="ds-motion-stage">
+            <button class="button">Passe o mouse <span>↗</span></button>
+          </div>
+          <div class="ds-motion-meta">
+            <h4>Hover Brutalista Rígido</h4>
+            <code>transform: translate(-3px, -3px); box-shadow: 5px 5px 0 var(--ink);</code>
+            <p>Resposta tátil instantânea nos botões e links de ação primária.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 4: COMPONENTES & ELEMENTOS -->
+    <section class="ds-section section-wrap" id="componentes">
+      <div class="section-heading reveal">
+        <div>
+          <p class="section-index">( 04 — BIBLIOTECA DE COMPONENTES )</p>
+          <h2>Elementos &<br /><em>blocos modulares.</em></h2>
+        </div>
+        <p>Catálogo de todos os blocos de interface e componentes visuais do ecossistema Órbita.</p>
+      </div>
+
+      <!-- Componentes: Marcas e Logos -->
+      <div class="ds-comp-block reveal">
+        <h3 class="ds-comp-title">1. Logotipo & Símbolo Orbital</h3>
+        <div class="ds-comp-preview ds-comp-row">
+          <div class="ds-brand-sample">
+            <a class="brand" href="#" onclick="return false;">
+              <span class="brand-mark"><i></i></span>
+              órbita<span>®</span>
+            </a>
+            <span class="ds-caption">Logo Padrão (Light Mode)</span>
+          </div>
+
+          <div class="ds-brand-sample ds-brand-sample--dark">
+            <a class="brand" href="#" onclick="return false;" style="color: #f1f0eb;">
+              <span class="brand-mark" style="border-color: #f1f0eb;"><i></i></span>
+              órbita<span style="color: #8f73ff;">®</span>
+            </a>
+            <span class="ds-caption" style="color: #74757e;">Logo Invertido (Dark Mode)</span>
+          </div>
+
+          <div class="ds-brand-sample">
+            <span class="brand-mark" style="transform: scale(1.6) rotate(-28deg);"><i></i></span>
+            <span class="ds-caption" style="margin-top: 14px;">Ícone Orbital Isolado</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Componentes: Botões e Links -->
+      <div class="ds-comp-block reveal">
+        <h3 class="ds-comp-title">2. Botões, Ações & Links</h3>
+        <div class="ds-comp-preview">
+          <div class="ds-buttons-row">
+            <a class="button" href="#" onclick="return false;">Botão Primário <span>↗</span></a>
+            <a class="button button--outline" href="#" onclick="return false;">Botão Outline <span>↗</span></a>
+            <a class="button button--small" href="#" onclick="return false;">Botão Pequeno <span>↗</span></a>
+            <a class="button button--small button--outline" href="#" onclick="return false;">Pequeno Outline <span>↗</span></a>
+          </div>
+
+          <div class="ds-links-row" style="margin-top: 24px;">
+            <a class="text-link" href="#" onclick="return false;">Explorar órbitas <b>↓</b></a>
+            <a class="text-link" href="#" onclick="return false;">Nossa forma de pensar <b>↘</b></a>
+            <a class="text-link" href="#" onclick="return false;">Ver todos os projetos <b>↗</b></a>
+            <a class="contact-email" href="#" onclick="return false;" style="font-size: 20px;">contato@orbita.studio <span>↗</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Componentes: Badges, Eyebrows & Metadados -->
+      <div class="ds-comp-block reveal">
+        <h3 class="ds-comp-title">3. Eyebrows, Badges & Metadados Técnicos</h3>
+        <div class="ds-comp-preview ds-badges-row">
+          <div class="eyebrow" style="margin:0;"><span></span> Estúdio digital independente</div>
+          <div class="section-index">( 01 — MANIFESTO )</div>
+          <div class="section-index">( 02 — PROCESSO )</div>
+          <span class="ds-badge ds-badge--acid">Status: Em Órbita</span>
+          <span class="ds-badge ds-badge--violet">Ano: 2025</span>
+          <p class="art-label" style="position: static; color: var(--ink);">00° 23' 45'' S — órbita criativa</p>
+        </div>
+      </div>
+
+      <!-- Componentes: Cards de Processo -->
+      <div class="ds-comp-block reveal">
+        <h3 class="ds-comp-title">4. Cards de Processo & Métricas</h3>
+        <div class="process-grid" style="border: 1px solid var(--line); border-radius: 4px;">
+          <article class="process-card" style="padding-left: 24px;">
+            <span>01</span>
+            <div class="card-icon">⌁</div>
+            <h3>Imersão</h3>
+            <p>Encontramos o centro de gravidade da sua marca: contexto, cultura e ambição.</p>
+          </article>
+          <article class="process-card">
+            <span>02</span>
+            <div class="card-icon">◌</div>
+            <h3>Direção</h3>
+            <p>Transformamos descobertas em um território que só poderia ser seu.</p>
+          </article>
+          <article class="process-card">
+            <span>03</span>
+            <div class="card-icon">↗</div>
+            <h3>Expansão</h3>
+            <p>Damos forma à ideia e criamos experiências prontas para ganhar o mundo.</p>
+          </article>
+        </div>
+      </div>
+
+      <!-- Componentes: Cards de Cases de Projeto -->
+      <div class="ds-comp-block reveal">
+        <h3 class="ds-comp-title">5. Showcase de Projetos (Cases)</h3>
+        <div class="projects">
+          <article class="project project--aurora">
+            <div class="project-visual">
+              <div class="aurora-word">AURORA</div>
+              <div class="aurora-sun"></div>
+            </div>
+            <div class="project-meta">
+              <div>
+                <h3>Aurora House</h3>
+                <p>Branding · Digital</p>
+              </div>
+              <span>2024 ↗</span>
+            </div>
+          </article>
+
+          <article class="project project--nexo">
+            <div class="project-visual">
+              <div class="nexo-shape n1"></div>
+              <div class="nexo-shape n2"></div>
+              <div class="nexo-shape n3"></div>
+              <strong>nexo</strong>
+            </div>
+            <div class="project-meta">
+              <div>
+                <h3>Nexo Energia</h3>
+                <p>Estratégia · Produto</p>
+              </div>
+              <span>2024 ↗</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Componentes: Ilustração Cósmica Hero -->
+      <div class="ds-comp-block reveal">
+        <h3 class="ds-comp-title">6. Composição Cósmica Hero (Planet & Orbits)</h3>
+        <div class="hero-art" style="height: 380px; max-width: 600px; margin: auto;">
+          <div class="orbit orbit--one"></div>
+          <div class="orbit orbit--two"></div>
+          <div class="orbit orbit--three"></div>
+          <div class="planet"><div class="planet-core"></div></div>
+          <div class="satellite satellite--one"></div>
+          <div class="satellite satellite--two"></div>
+          <p class="art-label">00° 23' 45'' S<br />órbita criativa</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 5: GRID & LAYOUT -->
+    <section class="ds-section section-wrap" id="layout">
+      <div class="section-heading reveal">
+        <div>
+          <p class="section-index">( 05 — GRID, ESPAÇAMENTO & REGRAS )</p>
+          <h2>Estrutura de layout e<br /><em>grelha responsiva.</em></h2>
+        </div>
+        <p>Regras de proporção, container máximo, quebras de breakpoint e consistência estrutural.</p>
+      </div>
+
+      <div class="ds-grid-rules reveal">
+        <div class="ds-rule-item">
+          <h4>Largura do Container</h4>
+          <code>width: min(1280px, calc(100% - 80px));</code>
+          <p>Centralizado automaticamente com margens laterais fluidas de 40px em desktop.</p>
+        </div>
+
+        <div class="ds-rule-item">
+          <h4>Breakpoint Mobile</h4>
+          <code>@media (max-width: 760px) { ... }</code>
+          <p>Margem lateral reduz para 20px (<code>calc(100% - 40px)</code>) e colunas empilham linearmente.</p>
+        </div>
+
+        <div class="ds-rule-item">
+          <h4>Textura Global (Noise)</h4>
+          <code>position: fixed; inset: 0; opacity: 0.045;</code>
+          <p>Camada fixa com filtro fractal SVG sutil que adiciona profundidade analógica a toda a página.</p>
+        </div>
+
+        <div class="ds-rule-item">
+          <h4>Cursor Dinâmico (Glow)</h4>
+          <code>background: radial-gradient(circle, rgba(199,255,53,.16), transparent 65%);</code>
+          <p>Aura de 340px com easing suave que segue o ponteiro do usuário em telas não táteis.</p>
+        </div>
+      </div>
+
+      <!-- Guia de Implementação Rápida -->
+      <div class="ds-quickstart reveal">
+        <div class="ds-quickstart-header">
+          <h4>🚀 Como Usar os Tokens no Projeto</h4>
+        </div>
+        <pre class="ds-code-block"><code>/* Importação dos tokens no seu arquivo CSS */
+:root {
+  --ink: #10111b;
+  --paper: #f1f0eb;
+  --acid: #c7ff35;
+  --violet: #8f73ff;
+  --muted: #74757e;
+  --line: rgba(16, 17, 27, .16);
+  --display: 'Manrope', Arial, sans-serif;
+  --mono: 'DM Mono', monospace;
+}
+
+/* Exemplo de botão no padrão do sistema */
+.meu-botao {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 20px;
+  background: var(--acid);
+  color: var(--ink);
+  font-weight: 700;
+  border: 1px solid var(--ink);
+  transition: transform .25s, box-shadow .25s;
+}
+.meu-botao:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 5px 5px 0 var(--ink);
+}</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer do Design System -->
+  <footer class="footer section-wrap">
+    <a class="brand" href="/"><span class="brand-mark"><i></i></span> órbita<span>®</span></a>
+    <p>Design System Documentação · Órbita Studio © 2025</p>
+    <div>
+      <a href="/">Voltar à Página Inicial</a>
+      <a href="#inicio">Voltar ao Topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
